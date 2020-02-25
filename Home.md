@@ -1,0 +1,2 @@
+Welcome to the ScientificCalculator wiki!
+A command line scientific calculator in construction so it cannot be used now and I have little mathematical knowledge so I cannot realize many functions and it is used by me, so I do not need to use the mathematical knowledge that I do not have.
